@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GeeVee Growth: AI SEO lead generation for agencies</title>
+<meta name="description" content="GeeVee Growth finds what people in your suburbs are asking, writes the answers in your voice, and turns the readers into sale and rental appraisal requests.">
+<link rel="canonical" href="https://www.geevee.app/growth">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201254%201254%22%3E%3Crect%20width%3D%221254%22%20height%3D%221254%22%20rx%3D%22280%22%20fill%3D%22%234FBFCA%22%2F%3E%3Cg%20transform%3D%22translate(0%2012)%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2290%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M340%20605%20L600%20360%20Q625%20340%20650%20360%20L910%20605%22%2F%3E%3Cpath%20d%3D%22M525%20585%20C470%20630%20430%20680%20430%20740%20C430%20810%20490%20872%20560%20872%20L685%20872%20C760%20872%20810%20790%20815%20730%20C818%20700%20800%20680%20775%20680%20L635%20680%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GeeVee">
+<meta property="og:title" content="GeeVee Growth: AI SEO lead generation for agencies">
+<meta property="og:description" content="GeeVee Growth finds what people in your suburbs are asking, writes the answers in your voice, and turns the readers into sale and rental appraisal requests.">
+<meta property="og:url" content="https://www.geevee.app/growth">
+<meta property="og:image" content="https://www.geevee.app/growth/assets/marketing-studio-ai-seo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/growth/assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/growth/assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Geist';font-style:normal;font-weight:300 700;font-display:swap;src:url("/growth/assets/geist-latin.woff2") format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url("/growth/assets/inter-latin.woff2") format('woff2')}
+</style>
+<style>
+body{margin:0;background:#F6F7F7}
+a{color:#1A7480}a:hover{color:#18191B}
+input,select{font:inherit;color:#18191B}
+input::placeholder{color:#8A8E95}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details[open] .faq-plus{transform:rotate(45deg)}
+html{scroll-behavior:smooth}
+.prog{position:fixed;left:0;right:0;top:0;height:3px;background:#4FBFCA;transform-origin:0 50%;transform:scaleX(0);z-index:9}
+.lift{transition:transform .3s ease,box-shadow .3s ease}.lift:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(24,25,27,.10)}
+.marq{display:flex;gap:12px;width:max-content;animation:marq 48s linear infinite}.marq-wrap:hover .marq{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes intro{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(56px)}to{opacity:1;transform:none}}
+@keyframes flat{from{opacity:.5;transform:perspective(1600px) rotateX(26deg) scale(.88)}to{opacity:1;transform:none}}
+@keyframes zoom{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes hdr{to{box-shadow:0 10px 30px rgba(24,25,27,.08);background:rgba(255,255,255,.94)}}
+.in{animation:intro .9s cubic-bezier(.2,.7,.2,1) both}.in2{animation-delay:.12s}.in3{animation-delay:.24s}.in4{animation-delay:.36s}
+@supports (animation-timeline: view()){
+.prog{animation:grow linear both;animation-timeline:scroll(root)}
+.hdr{animation:hdr linear both;animation-timeline:scroll(root);animation-range:0 180px}
+.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 26%}
+.rv.d1{animation-range:entry 12% cover 33%}.rv.d2{animation-range:entry 24% cover 40%}
+.tilt{animation:flat linear both;animation-timeline:view();animation-range:entry 0% cover 42%}
+.zoom{animation:zoom linear both;animation-timeline:view();animation-range:entry 0% cover 34%}
+}
+@media (prefers-reduced-motion: reduce){.prog,.hdr,.rv,.tilt,.zoom,.in,.marq{animation:none!important}html{scroll-behavior:auto}}
+/* Additions for the live page (not in the design export) */
+#demo{scroll-margin-top:200px}
+#demo:focus-within{border-color:#4FBFCA!important;box-shadow:0 0 0 4px rgba(79,191,202,.18),0 12px 32px rgba(24,25,27,.06)!important}
+#demo button[disabled]{opacity:.6;cursor:default!important}
+.demo-status{margin:12px 0 0;font-size:14px;font-weight:600;color:#5B5F66}
+.demo-status:empty{display:none}
+.demo-status[data-state="error"]{color:#B3261E}
+.demo-status[data-state="done"]{color:#1A7480}
+/* Small screens. The design was drawn at 1440px wide; these keep it usable on tablets and phones. */
+@media (max-width:980px),(max-height:520px){
+/* The stacking cards are taller than a phone screen, so a pinned card would hide its own lower half. */
+.stack{position:static!important}
+}
+@media (max-width:820px){
+/* The one-row demo form no longer fits: stack the fields instead of wrapping inside a pill. */
+#demo{border-radius:24px!important;padding:8px!important;max-width:520px!important;gap:0!important}
+#demo label{flex:1 1 100%!important;box-sizing:border-box;border-left:none!important;padding:10px 16px!important}
+#demo label+label{border-top:1px solid #E3E4E6}
+#demo button{flex:1 1 100%!important;margin-top:8px}
+}
+@media (max-width:680px){
+/* Keep the header on one row: logo and the Book a demo button. */
+.nav-link{display:none}
+}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #F6F7F7; color: #18191B; font-family: 'Inter', Arial, sans-serif; font-size: 16px; line-height: 1.55">
+
+<div class="prog" aria-hidden="true"></div>
+<header class="hdr" style="position: sticky; top: 0; z-index: 5; background: rgba(246,247,247,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid #E6E8EA">
+<div style="max-width: 1240px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #18191B">
+<svg role="img" aria-label="GeeVee logo" width="28" height="28" viewBox="0 0 1254 1254"><rect width="1254" height="1254" rx="280" fill="#4FBFCA"></rect><g transform="translate(0 12)" fill="none" stroke="#ffffff" stroke-width="90" stroke-linecap="round" stroke-linejoin="round"><path d="M340 605 L600 360 Q625 340 650 360 L910 605"></path><path d="M525 585 C470 630 430 680 430 740 C430 810 490 872 560 872 L685 872 C760 872 810 790 815 730 C818 700 800 680 775 680 L635 680"></path></g></svg>
+<span style="font-family: 'Geist', Arial, sans-serif; font-size: 18px; font-weight: 600; letter-spacing: -0.01em">GeeVee <span style="color: #1A7480">Growth</span></span>
+</a>
+<nav aria-label="Main" style="display: flex; align-items: center; gap: 4px; flex-wrap: wrap">
+<a class="nav-link" href="#how" style="color: #18191B; text-decoration: none; font-size: 14px; padding: 10px 12px; border-radius: 8px">How it works</a>
+<a class="nav-link" href="#results" style="color: #18191B; text-decoration: none; font-size: 14px; padding: 10px 12px; border-radius: 8px">Results</a>
+<a class="nav-link" href="#pricing" style="color: #18191B; text-decoration: none; font-size: 14px; padding: 10px 12px; border-radius: 8px">Pricing</a>
+<a class="nav-link" href="#faq" style="color: #18191B; text-decoration: none; font-size: 14px; padding: 10px 12px; border-radius: 8px">FAQ</a>
+<a href="#demo" style="margin-left: 8px; background: #4FBFCA; color: #0E2F33; text-decoration: none; font-size: 14px; font-weight: 600; padding: 11px 20px; border-radius: 999px">Book a demo</a>
+</nav>
+</div>
+</header>
+
+<section id="top" style="max-width: 1240px; margin: 0 auto; padding: 88px 24px 0; text-align: center; display: flex; flex-direction: column; align-items: center">
+<p class="in" style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #1A7480">AI SEO LEAD GENERATION FOR AGENCIES</p>
+<h1 class="in in2" style="margin: 18px 0 0; font-family: 'Geist', Arial, sans-serif; font-size: clamp(40px, 5.6vw, 76px); line-height: 1.05; font-weight: 400; letter-spacing: -0.035em; max-width: 1100px">Get found.<br>Let <span style="color: #4FBFCA">sellers &amp; landlords</span><br>come to you.</h1>
+<p class="in in3" style="margin: 26px 0 0; font-size: 17px; font-weight: 600">Be the agency Google and AI search platforms recommend.</p>
+<p class="in in3" style="margin: 10px 0 0; font-size: 17px; color: #5B5F66; max-width: 680px">GeeVee Growth finds what people in your suburbs are asking, writes the answers in your voice, and turns the readers into sale and rental appraisal requests.</p>
+<p class="in in3" style="margin: 18px 0 0; font-size: 16px; font-weight: 600">We write the answers. You approve them. Sellers and landlords find you.</p>
+
+<form class="in in4" id="demo" aria-label="Book a demo" novalidate style="margin-top: 32px; width: 100%; max-width: 760px; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; box-shadow: 0 12px 32px rgba(24,25,27,0.06); padding: 6px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px; text-align: left">
+<label style="flex: 1 1 160px; min-width: 0; padding: 6px 18px; display: flex; flex-direction: column"><span style="font-size: 11px; font-weight: 600; color: #5B5F66">Name</span><input type="text" name="name" autocomplete="name" placeholder="Your name" style="border: none; outline: none; background: transparent; font-size: 15px; padding: 2px 0"></label>
+<label style="flex: 1 1 180px; min-width: 0; padding: 6px 18px; border-left: 1px solid #E3E4E6; display: flex; flex-direction: column"><span style="font-size: 11px; font-weight: 600; color: #5B5F66">Email</span><input type="email" name="email" autocomplete="email" placeholder="you@agency.com.au" style="border: none; outline: none; background: transparent; font-size: 15px; padding: 2px 0"></label>
+<label style="flex: 1 1 150px; min-width: 0; padding: 6px 18px; border-left: 1px solid #E3E4E6; display: flex; flex-direction: column"><span style="font-size: 11px; font-weight: 600; color: #5B5F66">I am an…</span><select name="role" style="border: none; outline: none; background: transparent; font-size: 15px; padding: 2px 0"><option>Agency owner</option><option>Agent</option></select></label>
+<button type="submit" style="flex: none; border: none; background: #4FBFCA; color: #0E2F33; font: inherit; font-size: 15px; font-weight: 600; padding: 15px 26px; border-radius: 999px; cursor: pointer">Book a demo</button>
+</form>
+<p id="demo-status" class="demo-status" role="status" aria-live="polite"></p>
+<p style="margin: 14px 0 0; font-size: 13px; color: #5B5F66">See where your agency shows up in AI answers today.</p>
+
+<div class="tilt" style="margin-top: 64px; width: 100%; max-width: 1080px; background: #18191B; border-radius: 22px; padding: 10px; box-sizing: border-box; box-shadow: 0 40px 80px rgba(24,25,27,0.16)">
+<img src="/growth/assets/marketing-studio-ai-seo.jpg" width="1600" height="1140" decoding="async" fetchpriority="high" alt="The GeeVee Marketing studio, AI SEO tab: citations in AI answers, questions tracked, share of answers, and the questions people ask AI assistants checked across ChatGPT, Google AI, Perplexity and Gemini" style="width: 100%; height: auto; display: block; border-radius: 14px">
+</div>
+<p style="margin: 14px 0 0; font-size: 12px; color: #5B5F66">GeeVee product screen. Sample data.</p>
+</section>
+
+<section aria-label="Questions people ask about agents and suburbs" style="padding: 96px 0 0">
+<p style="margin: 0 0 22px; text-align: center; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #5B5F66">WHAT SELLERS AND LANDLORDS ARE ASKING</p>
+<div class="marq-wrap" style="overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)">
+<div class="marq"><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Who’s the best real estate agent in Coburg?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>How much is my house worth in Reservoir?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Is Coburg a good place to live?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>How do auctions work in Victoria?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>How long do houses take to sell in Preston?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Is now a good time to sell in Coburg?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>How much rent could I get in Preston?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Who’s the best property manager in Northcote?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>What are the best schools near Thornbury?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Which agent sells the most in Northcote?</span><span aria-hidden="true" style="display: contents"><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Who’s the best real estate agent in Coburg?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>How much is my house worth in Reservoir?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Is Coburg a good place to live?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>How do auctions work in Victoria?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>How long do houses take to sell in Preston?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Is now a good time to sell in Coburg?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>How much rent could I get in Preston?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Who’s the best property manager in Northcote?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>What are the best schools near Thornbury?</span><span style="flex: none; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 999px; padding: 12px 20px; font-size: 15px; white-space: nowrap; display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>Which agent sells the most in Northcote?</span></span></div>
+</div>
+<p style="margin: 18px 0 0; text-align: center; font-size: 13px; color: #5B5F66">Example questions. GeeVee Growth tracks the ones asked about your suburbs.</p>
+</section>
+
+<section aria-labelledby="why-h" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 1 1 160px; margin: 6px 0 0; font-size: 13px; color: #1A7480; display: flex; align-items: baseline; gap: 8px"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 4px; background: #4FBFCA; display: inline-block"></span>Why Growth</p>
+<div style="flex: 999 1 640px; min-width: 0">
+<h2 class="rv" id="why-h" style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.3; font-weight: 400; letter-spacing: -0.015em; max-width: 900px">Before a seller or landlord calls anyone, they ask Google or an AI assistant who to trust. With <span style="color: #1A7480">GeeVee Growth,</span> your agents are the answer, and every reader has a path to an appraisal.</h2>
+<div style="margin-top: 64px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+<div class="rv" style="border-top: 1px solid #D5D8DC; padding-top: 18px"><p style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: 56px; line-height: 1; font-weight: 400; letter-spacing: -0.03em">140+</p><p style="margin: 12px 0 0; font-size: 14px; color: #5B5F66">Keywords in Google’s top 3 at one agency’s September peak</p></div>
+<div class="rv d1" style="border-top: 1px solid #D5D8DC; padding-top: 18px"><p style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: 56px; line-height: 1; font-weight: 400; letter-spacing: -0.03em; text-decoration: underline; text-underline-offset: 8px; text-decoration-thickness: 2px">50</p><p style="margin: 12px 0 0; font-size: 14px; color: #5B5F66">Appraisal requests and enquiries from organic search</p></div>
+<div class="rv d2" style="border-top: 1px solid #D5D8DC; padding-top: 18px"><p style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: 56px; line-height: 1; font-weight: 400; letter-spacing: -0.03em">4</p><p style="margin: 12px 0 0; font-size: 14px; color: #5B5F66">AI assistants checked for your agency’s name, every week</p></div>
+</div>
+</div>
+</section>
+
+<section id="how" aria-labelledby="how-h" style="background: #EEF1F2; padding: 112px 24px">
+<div style="max-width: 1240px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 1 1 160px; margin: 6px 0 0; font-size: 13px; color: #1A7480; display: flex; align-items: baseline; gap: 8px"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 4px; background: #4FBFCA; display: inline-block"></span>How it works</p>
+<div style="flex: 999 1 640px; min-width: 0">
+<h2 class="rv" id="how-h" style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: clamp(34px, 3.6vw, 48px); line-height: 1.1; font-weight: 400; letter-spacing: -0.025em">Local questions in. <span style="color: #1A7480">Leads out.</span></h2>
+<p style="margin: 14px 0 0; font-size: 17px; color: #5B5F66; max-width: 640px">Ask an AI assistant who to call, and it names a few agents and cites the pages it trusts. Being cited is the new front page.</p>
+</div>
+</div>
+
+<div style="margin-top: 64px; display: flex; flex-direction: column; gap: 48px; padding-bottom: 40px">
+
+<div class="stack" style="position: sticky; top: 96px; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 22px; padding: 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; box-shadow: 0 -10px 40px rgba(24,25,27,0.06)">
+<div style="flex: 1 1 340px; min-width: 0"><p style="margin: 0; font-size: 13px; font-weight: 600; color: #1A7480">01</p><h3 style="margin: 8px 0 0; font-family: 'Geist', Arial, sans-serif; font-size: 28px; line-height: 1.2; font-weight: 500; letter-spacing: -0.02em">Find the questions</h3><p style="margin: 12px 0 0; color: #5B5F66">GeeVee finds what sellers, landlords and buyers ask about your suburbs, agents and prices, then checks whether ChatGPT, Google AI, Perplexity and Gemini mention or cite you. Every gap comes with a button to write the answer.</p></div>
+<div style="flex: 1 1 460px; min-width: 0; background: #F6F7F7; border: 1px solid #E3E4E6; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 8px; overflow-x: auto">
+<div style="display: grid; grid-template-columns: minmax(170px, 1fr) repeat(4, 74px); gap: 6px; font-size: 11px; color: #5B5F66; padding: 0 10px"><span style="font-weight: 600; letter-spacing: 0.06em">WHAT PEOPLE ASK</span><span style="text-align: center">ChatGPT</span><span style="text-align: center">Google AI</span><span style="text-align: center">Perplexity</span><span style="text-align: center">Gemini</span></div>
+<div style="display: grid; grid-template-columns: minmax(170px, 1fr) repeat(4, 74px); gap: 6px; align-items: center; background: #FFFFFF; border-radius: 10px; padding: 10px; font-size: 13px"><span style="font-weight: 600">Best real estate agent in Coburg?</span><span style="text-align: center; font-size: 11px; font-weight: 600; color: #1A7480; background: #E6F5F7; border-radius: 99px; padding: 4px 0">Mentioned</span><span style="text-align: center; font-size: 11px; font-weight: 600; color: #FFFFFF; background: #1A7480; border-radius: 99px; padding: 4px 0">Cited</span><span style="text-align: center; font-size: 11px; font-weight: 600; color: #1A7480; background: #E6F5F7; border-radius: 99px; padding: 4px 0">Mentioned</span><span style="text-align: center; font-size: 11px; font-weight: 600; color: #5B5F66; background: #ECEDEF; border-radius: 99px; padding: 4px 0">Not yet</span></div>
+<div style="display: grid; grid-template-columns: minmax(170px, 1fr) repeat(4, 74px); gap: 6px; align-items: center; background: #FFFFFF; border-radius: 10px; padding: 10px; font-size: 13px"><span style="font-weight: 600">How do auctions work in Victoria?</span><span style="text-align: center; font-size: 11px; font-weight: 600; color: #FFFFFF; background: #1A7480; border-radius: 99px; padding: 4px 0">Cited</span><span style="text-align: center; font-size: 11px; font-weight: 600; color: #FFFFFF; background: #1A7480; border-radius: 99px; padding: 4px 0">Cited</span><span style="text-align: center; font-size: 11px; font-weight: 600; color: #FFFFFF; background: #1A7480; border-radius: 99px; padding: 4px 0">Cited</span><span style="text-align: center; font-size: 11px; font-weight: 600; color: #1A7480; background: #E6F5F7; border-radius: 99px; padding: 4px 0">Mentioned</span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; background: #FFFFFF; border-radius: 10px; padding: 10px; font-size: 13px"><span style="font-weight: 600">How much is my house worth in Reservoir?</span><span style="flex: none; font-size: 12px; font-weight: 600; color: #FFFFFF; background: #18191B; border-radius: 8px; padding: 7px 12px">Write an answer</span></div>
+<p style="margin: 2px 10px 0; font-size: 11px; color: #5B5F66">Sample data.</p>
+</div>
+</div>
+
+<div class="stack" style="position: sticky; top: 120px; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 22px; padding: 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; box-shadow: 0 -10px 40px rgba(24,25,27,0.06)">
+<div style="flex: 1 1 340px; min-width: 0"><p style="margin: 0; font-size: 13px; font-weight: 600; color: #1A7480">02</p><h3 style="margin: 8px 0 0; font-family: 'Geist', Arial, sans-serif; font-size: 28px; line-height: 1.2; font-weight: 500; letter-spacing: -0.02em">Write the answers, in your voice</h3><p style="margin: 12px 0 0; color: #5B5F66">Suburb guides, market updates and how-we-sold stories, drafted for Google search and AI assistants. Social posts and video scripts too, planned for your best times. Nothing goes live until you approve it.</p></div>
+<div style="flex: 1 1 460px; min-width: 0; background: #F6F7F7; border: 1px solid #E3E4E6; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; color: #5B5F66">DRAFTED BY GEEVEE</span><span style="font-size: 11px; font-weight: 600; color: #1A7480; background: #E6F5F7; border-radius: 99px; padding: 4px 10px">Sample article</span></div>
+<p style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: 22px; line-height: 1.25; font-weight: 500">Coburg suburb guide: living, schools and prices</p>
+<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 8px 14px; font-size: 13px; border-top: 1px solid #E3E4E6; padding-top: 12px"><span style="color: #5B5F66">Answers</span><span>“Is Coburg a good place to live?”</span><span style="color: #5B5F66">Written for</span><span>Google search and AI assistants</span><span style="color: #5B5F66">Ends with</span><span>A link to request a free appraisal</span></div>
+<div style="display: flex; gap: 8px; margin-top: 4px"><span style="font-size: 13px; font-weight: 600; color: #FFFFFF; background: #18191B; border-radius: 8px; padding: 9px 14px">Approve and publish</span><span style="font-size: 13px; font-weight: 600; color: #18191B; background: #FFFFFF; border: 1px solid #D5D8DC; border-radius: 8px; padding: 8px 14px">Edit</span></div>
+</div>
+</div>
+
+<div class="stack" style="position: sticky; top: 144px; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 22px; padding: 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; box-shadow: 0 -10px 40px rgba(24,25,27,0.06)">
+<div style="flex: 1 1 340px; min-width: 0"><p style="margin: 0; font-size: 13px; font-weight: 600; color: #1A7480">03</p><h3 style="margin: 8px 0 0; font-family: 'Geist', Arial, sans-serif; font-size: 28px; line-height: 1.2; font-weight: 500; letter-spacing: -0.02em">Turn reach into leads</h3><p style="margin: 12px 0 0; color: #5B5F66">Every page points readers to an appraisal or enquiry. Each one lands in the GeeVee inbox, matched to the contact, with a reply drafted for you to approve.</p></div>
+<div style="flex: 1 1 460px; min-width: 0; background: #F6F7F7; border: 1px solid #E3E4E6; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.06em; color: #1A7480">NEW LEAD · ORGANIC SEARCH</span><span style="font-size: 11px; font-weight: 600; color: #5B5F66; background: #ECEDEF; border-radius: 99px; padding: 4px 10px">Sample lead</span></div>
+<p style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: 22px; line-height: 1.25; font-weight: 500">Appraisal request, Reservoir</p>
+<p style="margin: 0; font-size: 13px; color: #5B5F66">Found you through “How much is my house worth in Reservoir?”</p>
+<p style="margin: 0; font-size: 14px; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 10px; padding: 12px 14px">“We’re thinking of selling our 3-bedroom house next year. Could you give us an idea of what it’s worth?”</p>
+<div style="background: #E6F5F7; border-radius: 10px; padding: 12px 14px"><p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; color: #1A7480">REPLY DRAFTED BY GEEVEE</p><p style="margin: 6px 0 0; font-size: 14px">Thanks for getting in touch. I’d be glad to take a look. Are you free for a quick appraisal this Thursday or Saturday?</p></div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="results" aria-labelledby="res-h" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 1 1 160px; margin: 6px 0 0; font-size: 13px; color: #1A7480; display: flex; align-items: baseline; gap: 8px"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 4px; background: #4FBFCA; display: inline-block"></span>Results</p>
+<div style="flex: 999 1 640px; min-width: 0">
+<h2 class="rv" id="res-h" style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: clamp(34px, 3.6vw, 48px); line-height: 1.1; font-weight: 400; letter-spacing: -0.025em">From almost no top-3 rankings <span style="color: #1A7480">to 140+.</span></h2>
+<p style="margin: 14px 0 0; font-size: 17px; color: #5B5F66; max-width: 680px">Inside a working Melbourne agency using GeeVee Growth, December 2025 to December 2026.</p>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<figure class="zoom" style="flex: 3 1 480px; min-width: 0; margin: 0; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 18px; padding: 14px">
+<img src="/growth/assets/ahrefs-organic-growth.png" width="1068" height="729" decoding="async" alt="Ahrefs charts for the agency’s website, December 2025 to December 2026: organic traffic and organic pages rising from July to a September peak, and keywords in positions 1 to 3 growing from almost none to over 140 before falling back" style="width: 100%; height: auto; display: block; border-radius: 10px">
+<figcaption style="margin: 10px 4px 0; font-size: 12px; color: #5B5F66">Ahrefs, Dec 2025 to Dec 2026. Figures read from the chart.</figcaption>
+</figure>
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="rv lift" style="background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 16px; padding: 20px"><p style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: 40px; line-height: 1; letter-spacing: -0.02em; color: #1A7480">140+</p><p style="margin: 8px 0 0; font-size: 14px; color: #5B5F66">Keywords in Google’s top 3 at the September peak</p></div>
+<div class="rv d1 lift" style="background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 16px; padding: 20px"><p style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: 40px; line-height: 1; letter-spacing: -0.02em; color: #1A7480">~50</p><p style="margin: 8px 0 0; font-size: 14px; color: #5B5F66">In the top 3 today, from almost none a year ago</p></div>
+<div class="rv d2 lift" style="background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 16px; padding: 20px"><p style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: 40px; line-height: 1; letter-spacing: -0.02em; color: #1A7480; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px">50</p><p style="margin: 8px 0 0; font-size: 14px; color: #5B5F66">Appraisal requests and enquiries from organic search</p></div>
+</div>
+</div>
+<p style="margin: 24px 0 0; font-size: 14px; color: #5B5F66; max-width: 820px">Rankings and traffic peaked in September, then fell through a run of Google updates. GeeVee Growth has since been updated for those changes, so the agency is set to climb again.</p>
+</div>
+</section>
+
+<section aria-labelledby="cmp-h" style="background: #EEF1F2; padding: 112px 24px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 1 1 160px; margin: 6px 0 0; font-size: 13px; color: #1A7480; display: flex; align-items: baseline; gap: 8px"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 4px; background: #4FBFCA; display: inline-block"></span>Why organic</p>
+<div style="flex: 999 1 640px; min-width: 0">
+<h2 class="rv" id="cmp-h" style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: clamp(34px, 3.6vw, 48px); line-height: 1.1; font-weight: 400; letter-spacing: -0.025em">Leads you earn, <span style="color: #1A7480">not leads you rent.</span></h2>
+<div class="rv d1" style="margin-top: 40px; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 18px; overflow-x: auto">
+<table style="width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px">
+<thead><tr><th scope="col" style="text-align: left; padding: 18px 24px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #5B5F66; border-bottom: 1px solid #E3E4E6; width: 26%"></th><th scope="col" style="text-align: left; padding: 18px 24px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #5B5F66; border-bottom: 1px solid #E3E4E6">PAID LEADS</th><th scope="col" style="text-align: left; padding: 18px 24px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #1A7480; background: #E6F5F7; border-bottom: 1px solid #D2ECEF">GEEVEE GROWTH</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="text-align: left; font-weight: 600; padding: 16px 24px; border-bottom: 1px solid #EEEFF1">How you pay</th><td style="padding: 16px 24px; color: #5B5F66; border-bottom: 1px solid #EEEFF1">For every lead, every time</td><td style="padding: 16px 24px; background: #F3FAFB; border-bottom: 1px solid #E1F1F3">One monthly subscription</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 600; padding: 16px 24px; border-bottom: 1px solid #EEEFF1">When the spend stops</th><td style="padding: 16px 24px; color: #5B5F66; border-bottom: 1px solid #EEEFF1">The leads stop</td><td style="padding: 16px 24px; background: #F3FAFB; border-bottom: 1px solid #E1F1F3">Your pages stay live and can keep being found</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 600; padding: 16px 24px; border-bottom: 1px solid #EEEFF1">Whose name they see</th><td style="padding: 16px 24px; color: #5B5F66; border-bottom: 1px solid #EEEFF1">The platform’s</td><td style="padding: 16px 24px; background: #F3FAFB; border-bottom: 1px solid #E1F1F3">Your agency’s and your agents’</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 600; padding: 16px 24px; border-bottom: 1px solid #EEEFF1">What you build</th><td style="padding: 16px 24px; color: #5B5F66; border-bottom: 1px solid #EEEFF1">Nothing you own</td><td style="padding: 16px 24px; background: #F3FAFB; border-bottom: 1px solid #E1F1F3">Content and rankings in your name</td></tr>
+<tr><th scope="row" style="text-align: left; font-weight: 600; padding: 16px 24px">Where leads land</th><td style="padding: 16px 24px; color: #5B5F66">Another inbox to check</td><td style="padding: 16px 24px; background: #F3FAFB">The GeeVee inbox, matched to the contact</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 16px 0 0; font-size: 13px; color: #5B5F66">Rankings move with Google and AI updates, so content needs keeping up. GeeVee tracks it every week.</p>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="eco-h" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px 0; text-align: center">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #5B5F66">PART OF GEEVEE</p>
+<h2 class="rv" id="eco-h" style="margin: 14px 0 0; font-family: 'Geist', Arial, sans-serif; font-size: clamp(34px, 3.6vw, 48px); line-height: 1.1; font-weight: 400; letter-spacing: -0.025em">Growth brings them in. <span style="color: #4FBFCA">GeeVee does the rest.</span></h2>
+<div style="margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; text-align: left">
+<div class="rv lift" style="background: #18191B; color: #F5F5F6; border-radius: 20px; padding: 28px"><p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #4FBFCA">YOU ARE HERE · AI SEO AND MARKETING</p><h3 style="margin: 12px 0 0; font-family: 'Geist', Arial, sans-serif; font-size: 24px; font-weight: 500">GeeVee Growth</h3><p style="margin: 10px 0 0; font-size: 15px; color: #C4C7CC">Gets your agents found on Google and in AI answers, and turns that reach into leads.</p></div>
+<div class="rv d1 lift" style="background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 20px; padding: 28px"><p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #1A7480">AI SOFTWARE</p><h3 style="margin: 12px 0 0; font-family: 'Geist', Arial, sans-serif; font-size: 24px; font-weight: 500">GeeVee AI Assistant</h3><p style="margin: 10px 0 0; font-size: 15px; color: #5B5F66">The full CRM, run by AI. Every lead lands in one inbox, with the reply and follow-up prepared.</p></div>
+<div class="rv d2 lift" style="background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 20px; padding: 28px"><p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #1A7480">EXCLUSIVE PROPERTY PLATFORM</p><h3 style="margin: 12px 0 0; font-family: 'Geist', Arial, sans-serif; font-size: 24px; font-weight: 500">DOMA</h3><p style="margin: 10px 0 0; font-size: 15px; color: #5B5F66">Your agency’s own portal, where buyers who find you see private and off-market property first.</p></div>
+</div>
+<p style="margin: 20px 0 0; font-size: 14px; color: #5B5F66">GeeVee Advantage: all three in one subscription. Start with Growth and switch on more with a toggle.</p>
+</section>
+
+<section id="pricing" aria-labelledby="price-h" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 1 1 160px; margin: 6px 0 0; font-size: 13px; color: #1A7480; display: flex; align-items: baseline; gap: 8px"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 4px; background: #4FBFCA; display: inline-block"></span>Pricing</p>
+<div style="flex: 999 1 640px; min-width: 0">
+<h2 class="rv" id="price-h" style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: clamp(34px, 3.6vw, 48px); line-height: 1.1; font-weight: 400; letter-spacing: -0.025em">Simple, <span style="color: #1A7480">month to month.</span></h2>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 18px">
+<div class="rv lift" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E3E4E6; border-radius: 22px; padding: 32px; display: flex; flex-direction: column">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #1A7480">GEEVEE GROWTH</p>
+<p style="margin: 14px 0 0; display: flex; align-items: baseline; gap: 8px"><span style="font-family: 'Geist', Arial, sans-serif; font-size: 64px; line-height: 1; font-weight: 400; letter-spacing: -0.03em">$100</span><span style="font-size: 16px; color: #5B5F66">per month</span></p>
+<p style="margin: 12px 0 0; font-size: 15px; color: #5B5F66">AI SEO and marketing. Upgrade to GeeVee Advantage any time.</p>
+<a href="#demo" style="margin-top: 24px; align-self: flex-start; background: #4FBFCA; color: #0E2F33; text-decoration: none; font-size: 15px; font-weight: 600; padding: 14px 24px; border-radius: 999px">Book a demo</a>
+</div>
+<div class="rv d1" style="flex: 1 1 320px; min-width: 0; background: #EEF1F2; border-radius: 22px; padding: 32px">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #5B5F66">EVERY SUBSCRIPTION INCLUDES</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 15px">
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5 10 17 19 7"></path></svg>No setup fees</li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5 10 17 19 7"></path></svg>Month to month, with no lock-in contract</li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5 10 17 19 7"></path></svg>Every article and post approved by you</li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5 10 17 19 7"></path></svg>Weekly tracking on Google and four AI assistants</li>
+<li style="display: flex; gap: 12px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A7480" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><path d="M5 12.5 10 17 19 7"></path></svg>Your data stored in Australia, exportable any time</li>
+</ul>
+<p style="margin: 20px 0 0; font-size: 13px; color: #5B5F66">Prices in AUD, billed monthly.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h" style="border-top: 1px solid #E3E4E6; max-width: 1240px; margin: 0 auto; padding: 112px 24px; display: flex; flex-wrap: wrap; gap: 32px">
+<p style="flex: 1 1 160px; margin: 6px 0 0; font-size: 13px; color: #1A7480; display: flex; align-items: baseline; gap: 8px"><span aria-hidden="true" style="width: 7px; height: 7px; border-radius: 4px; background: #4FBFCA; display: inline-block"></span>FAQ</p>
+<div style="flex: 999 1 640px; min-width: 0">
+<h2 class="rv" id="faq-h" style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: clamp(34px, 3.6vw, 48px); line-height: 1.1; font-weight: 400; letter-spacing: -0.025em">Everything you<br>need to know</h2>
+<div class="rv d1" style="margin-top: 40px; border-top: 1px solid #DDE0E3">
+<details style="border-bottom: 1px solid #DDE0E3"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px">What is AI SEO?<span class="faq-plus" aria-hidden="true" style="font-size: 22px; color: #5B5F66; transition: transform 0.2s">+</span></summary><p style="margin: 0 0 20px; color: #5B5F66; max-width: 760px">People now ask ChatGPT, Google AI, Perplexity and Gemini who to call. Those assistants name a few agents and cite the pages they trust. AI SEO is making sure your agency’s pages are the ones they cite, as well as ranking on Google.</p></details>
+<details style="border-bottom: 1px solid #DDE0E3"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px">Does anything get published without me?<span class="faq-plus" aria-hidden="true" style="font-size: 22px; color: #5B5F66; transition: transform 0.2s">+</span></summary><p style="margin: 0 0 20px; color: #5B5F66; max-width: 760px">No. GeeVee drafts every article and post in your voice, and nothing goes live until you approve it.</p></details>
+<details style="border-bottom: 1px solid #DDE0E3"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px">Where do the leads go?<span class="faq-plus" aria-hidden="true" style="font-size: 22px; color: #5B5F66; transition: transform 0.2s">+</span></summary><p style="margin: 0 0 20px; color: #5B5F66; max-width: 760px">Appraisal requests and enquiries land in the GeeVee inbox, matched to the contact, with a reply drafted for you to approve.</p></details>
+<details style="border-bottom: 1px solid #DDE0E3"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px">What happens when Google changes?<span class="faq-plus" aria-hidden="true" style="font-size: 22px; color: #5B5F66; transition: transform 0.2s">+</span></summary><p style="margin: 0 0 20px; color: #5B5F66; max-width: 760px">Rankings move with Google and AI updates. GeeVee tracks your rankings and AI citations every week, and Growth is updated as search changes.</p></details>
+<details style="border-bottom: 1px solid #DDE0E3"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px">What does it cost?<span class="faq-plus" aria-hidden="true" style="font-size: 22px; color: #5B5F66; transition: transform 0.2s">+</span></summary><p style="margin: 0 0 20px; color: #5B5F66; max-width: 760px">$100 a month, with no setup fees and no lock-in contract.</p></details>
+</div>
+<p style="margin: 24px 0 0; font-size: 14px; color: #5B5F66">For any other questions, reach out to <a href="mailto:hello@geevee.app">hello@geevee.app</a></p>
+</div>
+</section>
+
+<section aria-labelledby="end-h" style="background: #18191B; color: #F5F5F6; padding: 104px 24px; text-align: center">
+<div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; align-items: center">
+<h2 class="rv" id="end-h" style="margin: 0; font-family: 'Geist', Arial, sans-serif; font-size: clamp(38px, 4.6vw, 60px); line-height: 1.06; font-weight: 400; letter-spacing: -0.03em">Get found. <span style="color: #4FBFCA">Let sellers &amp; landlords come to you.</span></h2>
+<p style="margin: 18px 0 0; font-size: 17px; color: #C4C7CC; max-width: 620px">See where your agency shows up in AI answers today, and what it would take to be the name they give.</p>
+<a class="lift" href="#demo" style="margin-top: 32px; background: #4FBFCA; color: #0E2F33; text-decoration: none; font-size: 16px; font-weight: 600; padding: 16px 30px; border-radius: 999px">Book a demo</a>
+</div>
+</section>
+
+<footer style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 1254 1254"><rect width="1254" height="1254" rx="280" fill="#4FBFCA"></rect><g transform="translate(0 12)" fill="none" stroke="#ffffff" stroke-width="90" stroke-linecap="round" stroke-linejoin="round"><path d="M340 605 L600 360 Q625 340 650 360 L910 605"></path><path d="M525 585 C470 630 430 680 430 740 C430 810 490 872 560 872 L685 872 C760 872 810 790 815 730 C818 700 800 680 775 680 L635 680"></path></g></svg>
+<span style="font-family: 'Geist', Arial, sans-serif; font-weight: 600">GeeVee</span><span style="font-size: 13px; color: #5B5F66">© GeeVee · geevee.app · @getgeevee</span>
+</div>
+<p style="margin: 0; flex: 1 1 420px; max-width: 620px; font-size: 12px; color: #5B5F66">Results shown are from a Melbourne agency using GeeVee Growth (Ahrefs, Dec 2025 to Dec 2026) and are not a guarantee of rankings, traffic or leads. Product screens use sample data.</p>
+</footer>
+
+</div>
+<script>
+(function () {
+  var form = document.getElementById("demo");
+  var status = document.getElementById("demo-status");
+  if (!form || !status) return;
+  var button = form.querySelector("button");
+  // Same Klaviyo account and list as the waitlist form on the home page.
+  var KLAVIYO = { companyId: "VwV7Rd", listId: "XsCvxP" };
+
+  function say(state, text) {
+    status.setAttribute("data-state", state);
+    status.textContent = text;
+  }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var name = form.elements.name.value.trim();
+    var email = form.elements.email.value.trim();
+    var role = form.elements.role.value;
+    if (!name) {
+      say("error", "Please enter your name.");
+      form.elements.name.focus();
+      return;
+    }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+      say("error", "Please enter a valid email address.");
+      form.elements.email.focus();
+      return;
+    }
+    button.disabled = true;
+    say("sending", "Sending…");
+    fetch("https://a.klaviyo.com/client/subscriptions?company_id=" + encodeURIComponent(KLAVIYO.companyId), {
+      method: "POST",
+      headers: { "Content-Type": "application/vnd.api+json", revision: "2024-10-15" },
+      body: JSON.stringify({
+        data: {
+          type: "subscription",
+          attributes: {
+            custom_source: "GeeVee Growth landing page",
+            profile: {
+              data: {
+                type: "profile",
+                attributes: { email: email, first_name: name, properties: { role: role, demo_requested: "GeeVee Growth" } },
+              },
+            },
+          },
+          relationships: { list: { data: { type: "list", id: KLAVIYO.listId } } },
+        },
+      }),
+    })
+      .then(function (r) {
+        if (!r.ok) throw new Error("Klaviyo answered " + r.status);
+        form.reset();
+        say("done", "Thanks. We’ll be in touch to book your demo.");
+      })
+      .catch(function () {
+        say("error", "Something went wrong. Please try again, or email hello@geevee.app.");
+      })
+      .then(function () {
+        button.disabled = false;
+      });
+  });
+})();
+</script>
+</body>
+</html>
